@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "looplane-cli"
+version = "0.1.0"
+description = "Download Looplane inputs and run your Python or Java solution against them"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.scripts]
+looplane = "looplane_cli:main"
+lll = "looplane_cli:load_main"
+llt = "looplane_cli:test_main"
+llr = "looplane_cli:run_main"
+
+[tool.setuptools]
+py-modules = ["looplane_cli"]

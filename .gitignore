@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pyre/
+.looplane-build/
+.venv/
+venv/
+
+# files from trying the CLI inside this folder
+.looplane
+in.txt
+test.txt
+test.ans
